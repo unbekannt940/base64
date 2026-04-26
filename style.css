@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    text-align: center;
+}
+
+header, button {
+    background-color: green;
+    color: white
+}
+
+header {
+    padding: 1px;
+}
+
+textarea {
+    margin-top: 10px;
+    background-color: #eee;
+    border: 2px solid black;
+}
+
+button {
+    background-color: green;
+    color: white;
+    height: 40px;
+    border: none;
+    font-weight: bold;
+    font-size: 15px;
+    
+    transition: 0.25s;
+}
+
+button:hover {
+    background-color: black;
+}
+
+#buttons-container button {
+    width: 100px;
+}
+
+#copy, #save {
+    margin-top: 5px;
+    width: 200px;
+}
